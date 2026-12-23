@@ -231,6 +231,6 @@ Emails go out from your own mailbox, held for your approval by default or sent o
 
 RankControl's AI visibility tracker tracks citations across 7 AI engines (ChatGPT, Perplexity, Gemini, Google AI Mode, DeepSeek, Google AI Overviews and Bing AI Summary, with Claude and Grok on your own API keys) for 100 tracked questions re-checked every week. Its Citation Sources list shows every domain the engines cite for those questions, with each domain's share, which is the Step 4 list for your own topic.
 
-The cons are on the pricing and feature pages. RankControl is one plan at $400 a month, or $4,000 a year, and the first 7 days are free but need a card. The Backlinks page says it does not guarantee placements or rankings ("No, and you should distrust anyone who does"), and its social threads cover Reddit and X only.
+The cons are on the pricing and feature pages. RankControl has two plans, Strike at $200 a month and Command at $400 a month, and the first 7 days are free but need a card. The Backlinks page says it does not guarantee placements or rankings ("No, and you should distrust anyone who does"), and its social threads cover Reddit and X only.
 
 This page goes over things like prospects, outreach, domain rating, traffic tracking, but not a spam score, disavow file or lost link report.  So in this post, the sorting still does the above steps.
