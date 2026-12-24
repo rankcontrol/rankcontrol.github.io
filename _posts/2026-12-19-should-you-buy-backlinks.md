@@ -240,7 +240,7 @@ You can do all of this yourself. RankControl's Backlinks feature finds [backlink
 
 On the feature's page, read December 18, prospects are resource pages that list tools like yours, sites citing a rival's guide and broken links your page could replace, each with the pitch already written. The pricing page adds that RankControl finds the contact and drafts each pitch. Emails go out from your own mailbox: by default you approve each send, and an autopilot mode sends within a daily cap.
 
-The cons are on the same page and on the pricing page. RankControl is one plan at $400 a month, or $4,000 a year, and the first 7 days are free but need a card. The page says it does not guarantee placements or rankings ("No, and you should distrust anyone who does"). Its social threads cover Reddit and X only.
+The cons are on the same page and on the pricing page. RankControl costs from $200 a month, or $2,000 a year, and the first 7 days are free but need a card. The page says it does not guarantee placements or rankings ("No, and you should distrust anyone who does"). Its social threads cover Reddit and X only.
 
 The Managed Backlinks add-on is just paid link placement. Keep that in mind when reading it with Google list in sight. You get 5 placements of DR 25+ sites for $350 a month, so $70 a link. Also it's not clear from the page if these are sponsored/nofollow links or not. So ask about that before you pay for it.
 

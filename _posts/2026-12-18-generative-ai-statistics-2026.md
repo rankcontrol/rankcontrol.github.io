@@ -249,7 +249,7 @@ The home numbers are more important for consumer brands. For example, 70% of con
 
 Knowing how many people use AI is the easy part. Knowing how many of them reach your site is harder. RankControl's AI traffic analytics [shows GPTBot, PerplexityBot and ClaudeBot visits and AI referrals per assistant](https://rctrl.com/analytics): its page says every visit lands in one of six buckets (organic, AI referral, direct, social, email or other), and each AI referral carries the name of the assistant that sent it, among them ChatGPT, Perplexity, Claude, Gemini, Copilot and Grok.
 
-There are real limits. RankControl is one plan at $400 a month or $4,000 a year, and the 7 free days need a card. The analytics tag can't be installed on Shopify, Wix or Notion, because those platforms block it, according to the same page. Google Analytics 4 (GA4) now groups AI visits into their own channel, which that page also says, so counting AI-referred visits alone doesn't need a paid tool.
+There are real limits. RankControl costs from $200 a month or $2,000 a year, and the 7 free days need a card. The analytics tag can't be installed on Shopify, Wix or Notion, because those platforms block it, according to the same page. Google Analytics 4 (GA4) now groups AI visits into their own channel, which that page also says, so counting AI-referred visits alone doesn't need a paid tool.
 
 RankControl analytics tracks visits, not number of users of assistants. That's what those surveys above are for. Didn't look to see if it separates out AI referrals by day of week.
 
