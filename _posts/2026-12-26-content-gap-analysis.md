@@ -1,7 +1,7 @@
 ---
 title: "We Mapped 3,874 Competitor Blog Posts. Only a Few Gaps Were Worth It."
 description: "A content gap analysis of 3,874 standing desk blog posts cut 29 gaps to six. On December 18 I re-ran the sitemaps, Google results and AI answers."
-date: 2026-12-27 13:10:00 +0700
+date: 2026-12-27 12:00:00 +0700
 tags: [content gap analysis, competitor content analysis, keyword gap analysis, backlink gap analysis, ecommerce seo]
 image: /assets/img/gh-138-content-gap-analysis-hero.jpg
 ---
