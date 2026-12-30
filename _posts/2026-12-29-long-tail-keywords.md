@@ -248,7 +248,7 @@ Roughly 8 to 10 hours to do an initial pass through all of this, by RankControl'
 
 ## Doing it by hand or with RankControl
 
-You can do every step by hand. RankControl's content engine [writes 1,200 to 4,000 word articles in your brand's voice (3,500 to 4,000 by default), based on the pages already ranking](https://rctrl.com/content-engine). Read on December 18, its page says the engine plans from live search data, discovers the questions AI engines answer about a category ranked by search demand, competition and citation potential, and that its Use Case pages answer one buyer question each.
+You can do every step by hand. RankControl's content engine [writes 1,200 to 4,000 word articles in your brand's voice (3,500 to 4,000 by default), planned from live search data](https://rctrl.com/content-engine). Read on December 18, its page says the engine discovers the questions AI engines answer about a category ranked by search demand, competition and citation potential, and that its Use Case pages answer one buyer question each.
 
 RankControl's AI visibility tracker tracks citations across 7 AI engines (ChatGPT, Perplexity, Gemini, Google AI Mode, DeepSeek, Google AI Overviews and Bing AI Summary), re-checking 100 tracked questions every week, which shows which pages the engines actually use.
 
